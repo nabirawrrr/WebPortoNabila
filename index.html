@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--=============== FAVICON ===============-->
+    <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon" />
+
+    <!--=============== REMIXICONS ===============-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.4.0/remixicon.css" crossorigin="" />
+
+    <!--=============== CSS ===============-->
+    <link rel="stylesheet" href="assets/css/styles.css" />
+
+    <title>Responsive Portfolio Website - Nabila</title>
+  </head>
+
+  <body>
+    <!--==================== HEADER ====================-->
+    <header class="header" id="header">
+      <nav class="nav container">
+        <a href="#" class="nav__logo">
+          <span class="nav_logo-circle">N</span>
+          <span class="nav_logo_name">Nabila Putri Rismayanti</span>
+        </a>
+
+         <div class="nav__menu" id="nav-menu">
+          <span class="nav__title"></span>
+
+          <ul class="nav__list">
+            <li class="nav__item"><a href="#home" class="nav__link">Home</a></li>
+            <li class="nav__item"><a href="#about" class="nav__link">About Me</a></li>
+           <li class="nav__item"><a href="#services"class="nav__link">Services</a></li>
+            <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
+            <li class="nav__item"><a href="#contact" class="nav__link">Contact Me</a></li>
+          </ul>
+
+    </div>
+
+          <!-- Close button -->
+          <div class="nav__close" id="nav-close">
+            <i class="ri-close-line"></i>
+          </div>
+        </div>
+
+        <div class="nav__buttons">
+          <!-- Toggle button -->
+          <div class="nav__toggle" id="nav-toggle">
+            <i class="ri-menu-4-line"></i>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!--==================== MAIN ====================-->
+    <main class="main">
+      <!--==================== HOME ====================-->
+      <section class="home section" id="home">
+        <div class="home__container container grid">
+          <h1 class="home__name">Nabila Putri Rismayanti</h1>
+
+          <div class="home__perfil">
+            <div class="home__image">
+              <img src="assets/img/foto dede.jpg" alt="Nabila" class="home__img" />
+              <div class="home__shadow"></div>
+
+              <img src="assets/img/curved-arrow.svg" alt="arrow" class="home__arrow" />
+              <img src="assets/img/random-lines.svg" alt="lines" class="home__line" />
+            </div>
+          </div>
+
+          <div class="home__info">
+            <!-- Tambahkan informasi singkat di sini -->
+          </div>
+        </div>
+      </section>
+
+      <!--==================== ABOUT ====================-->
+      <section class="about section" id="about">
+        <div class="container">
+          <h2 class="section__title">About Me</h2>
+          <p>
+            Saya adalah mahasiswa prodi Informatika di Universitas Pembangunan Nasional Veteran Jawa Timur. Saya belum memiliki keahlian atau kemampuan dalam bidang programing, tapi saya sangat tertarik untuk mempelajari sebuah bidang yang
+            belum saya kuasai, karena itulah saya memilih prodi ini.
+          </p>
+        </div>
+      </section>
+
+      <!--==================== SERVICES ====================-->
+      <section class="services section" id="services">
+        <div class="container">
+          <h2 class="section__title">Services</h2>
+          <p>HTML.</p>
+        </div>
+      </section>
+
+      <!--==================== PROJECTS ====================-->
+        <section id="projects">
+    <div class="section-header">
+        <h1>Project</h1>  <p>WEB PORTFOLIO.</p> </div>
+
+    </section>
+
+        <div class="project-grid">
+          <div class="project-item">
+            <img src="assets/img/project-1.jpg" alt="Portofolio Project - Halaman Utama" />
+          </div>
+
+          <div class="project-item">
+            <img src="assets/img/project-1.jpg" alt="Portofolio Project - Halaman Kontak" />
+          </div>
+
+          <div class="project-item">
+            <img src="assets/img/project-1.jpg" alt="Portofolio Project - Halaman Tentang Saya" />
+          </div>
+
+          <div class="project-item">
+            <img src="assets/img/project-1.jpg" alt="Proyek Kalkulator Sederhana" />
+          </div>
+          <div class="project-item">
+            <img src="assets/img/project-1.jpg" alt="Proyek Desain Web Lain" />
+          </div>
+          <div class="project-item">
+            <img src="assets/img/project-1.jpg" alt="Mini Game Sederhana" />
+          </div>
+        </div>
+      </section>
+
+      <!--==================== CONTACT ====================-->
+      <section id="contact">
+    <div class="section-header">
+        <h1>Contact Me</h1>
+    </div>
+
+    <div class="contact-container">
+        <form class="contact-form">
+            <div class="input-group">
+                <input type="text" id="full-name" placeholder="Full Name" required>
+                <input type="email" id="email-address" placeholder="Email Address" required>
+            </div>
+            
+            <div class="input-group">
+                <input type="tel" id="mobile-number" placeholder="Mobile Number">
+                <input type="text" id="email-subject" placeholder="Email Subject" required>
+            </div>
+            
+           <div class="message-group">
+    <textarea id="your-message" placeholder="Your Message" rows="8" required></textarea>
+</div>
+<button type="submit" class="submit-button">Send Message</button>
+        </form>
+    </div>
+</section>
+
+    <!--==================== FOOTER ====================-->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2025 Nabila. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!--=============== MAIN JS ===============-->
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

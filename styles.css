@@ -1,0 +1,468 @@
+/*=============== GOOGLE FONTS ===============*/
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+/*=============== BASE ===============*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/*=============== REUSABLE CLASSES ===============*/
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section {
+  padding: 4rem 0;
+}
+
+.section__title {
+  font-size: 2rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 2rem;
+  position: relative;
+  color: #222;
+}
+
+.section__title::after {
+  content: "";
+  width: 50px;
+  height: 3px;
+  background-color: #0077ff;
+  display: block;
+  margin: 0.5rem auto 0;
+  border-radius: 3px;
+}
+
+/*=============== HEADER ===============*/
+.header {
+  width: 100%;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 4rem;
+}
+
+.nav__logo {
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  color: #0077ff;
+  text-decoration: none;
+}
+
+.nav_logo-circle {
+  display: inline-block;
+  background: #0077ff;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  text-align: center;
+  line-height: 32px;
+  margin-right: 8px;
+}
+
+.nav__menu {
+  display: flex;
+}
+
+.nav__list {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.nav__link {
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav__link:hover {
+  color: #0077ff;
+}
+
+.nav__toggle,
+.nav__close {
+  display: none;
+}
+
+/*=============== HOME ===============*/
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 100vh;
+  padding-top: 5rem;
+}
+
+.home__container {
+  display: grid;
+  gap: 2rem;
+}
+
+.home__name {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #0077ff;
+}
+
+.home__perfil {
+  display: flex;
+  justify-content: center;
+}
+
+.home__image {
+  position: relative;
+  width: 250px;
+  height: 250px;
+}
+
+.home__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #0077ff;
+  box-shadow: 0px 8px 20px rgba(0, 119, 255, 0.3);
+}
+
+.home__shadow {
+  position: absolute;
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  height: 20px;
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 50%;
+}
+
+/*=============== ABOUT, SERVICES, PROJECTS, CONTACT ===============*/
+.about p,
+.services p,
+.projects p,
+.contact p {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 1rem;
+  color: #555;
+}
+
+/*=============== FOOTER ===============*/
+.footer {
+  background: #0077ff;
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 0;
+  margin-top: 2rem;
+}
+
+/*=============== RESPONSIVE ===============*/
+@media screen and (max-width: 768px) {
+  .nav__menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 250px;
+    height: 100vh;
+    background: #fff;
+    flex-direction: column;
+    padding: 2rem;
+    transition: right 0.4s;
+  }
+
+  .nav__list {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .nav__toggle {
+    display: block;
+    cursor: pointer;
+    font-size: 1.5rem;
+  }
+
+  .nav__close {
+    display: block;
+    font-size: 1.5rem;
+    align-self: flex-end;
+    cursor: pointer;
+  }
+
+  .show-menu {
+    right: 0;
+  }
+}
+.social-icons {
+  display: flex;
+  justify-content: center; /* Posisi horizontal tengah */
+  align-items: center; /* (optional) Posisi vertikal tengah jika diperlukan */
+  margin-top: 1rem;
+  gap: 1.5rem; /* Jarak antar ikon */
+}
+
+.social-link {
+  font-size: 2rem;
+  color: #333;
+  transition: color 0.3s;
+}
+
+.social-link:hover {
+  color: #0077b5; /* Warna saat hover */
+}
+
+/* ========================================================================= */
+/* BASE STYLES & TEMA GLOBAL (Putih) */
+/* ========================================================================= */
+
+body {
+  background-color: #ffffff; /* Latar belakang Putih */
+  color: #1a1a2e; /* Warna teks utama (Dark Blue/Hampir Hitam) */
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Warna aksen untuk semua highlight (garis bawah, kata kunci) */
+.highlight {
+  color: #00bcd4; /* Biru muda cerah */
+}
+
+/* ========================================================================= */
+/* STYLING JUDUL BAGIAN (Services, Project) */
+/* ========================================================================= */
+
+.section-header {
+  text-align: center;
+  padding: 60px 0 20px;
+}
+
+.section-header h1 {
+  font-size: 3em;
+  color: #1a1a2e;
+  margin-bottom: 5px;
+}
+
+/* Garis bawah pada judul */
+.section-header h1::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #00bcd4; /* Warna Biru Aksen */
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+/* Teks subjudul kecil di bawah judul utama */
+.section-header p {
+  color: #555555; /* Abu-abu sedang */
+  font-size: 1.1em;
+  margin-top: 20px;
+}
+
+/* ========================================================================= */
+/* STYLING PROJECT GRID (Kotak Gambar) */
+/* ========================================================================= */
+
+.project-grid {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto 80px;
+  display: grid;
+  /* Grid 3 kolom untuk desktop */
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.project-item {
+  background-color: #f0f0f0; /* Latar belakang kotak proyek (abu-abu sangat terang) */
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Bayangan lembut */
+  transition: transform 0.3s;
+}
+
+.project-item:hover {
+  transform: translateY(-5px);
+}
+
+.project-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+/* ========================================================================= */
+/* STYLING FORMULIR KONTAK */
+/* ========================================================================= */
+
+.contact-container {
+  width: 90%;
+  max-width: 800px;
+  margin: 80px auto;
+  padding: 40px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* Styling dasar untuk semua input text/email/tel dan textarea */
+input[type="text"], 
+input[type="email"],
+
+/* Pastikan base body sudah diatur ke putih di bagian atas style.css Anda */
+body {
+  background-color: #ffffff;
+  color: #1a1a2e;
+}
+
+/* --- Styling Header (Untuk Judul "Contact Me") --- */
+.section-header {
+  text-align: center;
+  padding: 60px 0 20px;
+}
+
+.section-header h1 {
+  font-size: 3em;
+  color: #1a1a2e;
+  margin-bottom: 5px;
+}
+
+/* Garis bawah pada judul */
+.section-header h1::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #00bcd4; /* Warna Biru Aksen */
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+/* --- Styling Formulir Kontak --- */
+
+.contact-container {
+  width: 90%;
+  max-width: 800px;
+  margin: 0 auto 80px; /* Jarak bawah */
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* Styling dasar untuk input baris atas/bawah (kecuali textarea) */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="text"][id="email-subject"] {
+  /* Target input subject */
+  padding: 15px 20px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  background-color: #f8f8f8; /* Warna box input abu-abu terang */
+  color: #1a1a2e; /* Teks input gelap */
+  font-size: 1em;
+  outline: none;
+  height: 20px; /* Tinggi standar untuk input baris */
+}
+
+/* Styling KHUSUS untuk textarea (Your Message) - Kolom Pesan Besar */
+textarea {
+  width: 100%;
+  min-height: 150px; /* Membuat kolom pesan tinggi (ubah nilai ini jika ingin lebih tinggi) */
+  resize: vertical;
+  box-sizing: border-box; /* SANGAT PENTING: Memastikan lebar 100% tetap rapi */
+
+  /* Styling tampilan */
+  padding: 15px 20px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  background-color: #f8f8f8;
+  color: #1a1a2e;
+  font-size: 1em;
+  outline: none;
+  height: auto;
+}
+
+/* Placeholder text */
+::placeholder {
+  color: rgba(0, 0, 0, 0.4);
+}
+
+/* --- Styling Tombol Kirim --- */
+.submit-button {
+  padding: 15px 30px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 1.1em;
+  font-weight: bold;
+  color: #1a1a2e;
+  background: linear-gradient(90deg, #00bcd4, #39ffea);
+  box-shadow: 0 0 15px rgba(0, 204, 255, 0.6);
+  align-self: center;
+  width: 200px;
+  transition: all 0.3s ease;
+}
+
+.submit-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 25px rgba(0, 204, 255, 0.8);
+}
